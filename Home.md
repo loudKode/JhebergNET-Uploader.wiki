@@ -1,5 +1,5 @@
 Welcome to the JhebergNET-Uploader wiki!
-Multi Mirror Upload Files to Multiple Sites
+> Multi Mirror Upload Files to Multiple Sites
 
 * Supported Fileshareing Sites:
 * * Bdupload
