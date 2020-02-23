@@ -1,4 +1,4 @@
-Welcome to the JhebergNET-Uploader wiki!
+
 > Multi Mirror Upload Files to Multiple Sites .. Upload Once Distribute everywhere
 > ## uploads your files to multiple file hosting sites. You just need to upload your file to our server once, it will be automatically uploaded to several free file hosts .
 * Supported Fileshareing Sites:
