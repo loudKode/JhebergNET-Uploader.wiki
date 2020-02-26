@@ -34,6 +34,10 @@
 * * Zippyshare
 
 
+`Download:`
+[https://github.com/loudKode/JhebergNET-Uploader/releases](https://github.com/loudKode/JhebergNET-Uploader/releases)<br>
+`Help:`
+[https://github.com/loudKode/JhebergNET-Uploader/wiki](https://github.com/loudKode/JhebergNET-Uploader/wiki)<br>
 
 
 ![main](https://i.postimg.cc/0y3Zm5MD/Jheberg-NET-Uploader-kj-Da-Mslx-UM.png)
