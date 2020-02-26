@@ -36,6 +36,5 @@
 
 
 
-![https://i.postimg.cc/YChRxNXN/ure-Wiz576.png](https://i.postimg.cc/YChRxNXN/ure-Wiz576.png)
+![main](https://i.postimg.cc/0y3Zm5MD/Jheberg-NET-Uploader-kj-Da-Mslx-UM.png)
 
-![https://i.postimg.cc/v805bvBk/Jheberg-NET-Uploader-ocj-Fjv-AFd-J.png](https://i.postimg.cc/v805bvBk/Jheberg-NET-Uploader-ocj-Fjv-AFd-J.png)
