@@ -19,14 +19,12 @@
 * * nofile
 * * oboom
 * * Onefichier
-* * openload
 * * rapidgator
 * * sendspace
 * * shareonline
 * * solidfiles
 * * turbobit
 * * tusfiles
-* * Twogiga
 * * Uploadboy
 * * Uploaded
 * * Uppit
